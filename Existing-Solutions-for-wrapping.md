@@ -54,8 +54,7 @@ In industrial settings, HMIs can be used to:
 # 2.Chocolate bar wrapping.
 
 ![](https://i.ytimg.com/vi/j9anJWGYUEw/hqdefault.jpg)
-fig w choco bar wrapper machine [12]** https://www.youtube.com/watch?v=j9anJWGYUEw
-
+fig w choco bar wrapper machine [09]
 
 
 This project uses concepts of kinematics, dynamics, 3D modeling, toleranceanalysis , 
