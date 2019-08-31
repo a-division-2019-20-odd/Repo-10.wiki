@@ -5,7 +5,7 @@
 
 |machanical components  | electrical components     |
 |-----------------------|---------------------------|
-|' Servo motor       '  |Machine control using HMI. |
+|  Servo motor          | Machine control using HMI |
 | A.C. motor            |  P.L.C control panel board| http://www.bkaymachineworks.com/confectionery-machines-spares.html
 |Sheet Metal            |                           |
 |leadscrew              |                           |
@@ -66,6 +66,7 @@ chocolate bars can be reduced.
  Drawing
 The following figures depict the general gear, pulley, and axle layout. The colored letters label
 the gears, the black letters label the shafts
+
 
 [13]https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
 
