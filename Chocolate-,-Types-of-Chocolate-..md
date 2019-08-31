@@ -9,3 +9,4 @@ The main types of chocolate are white chocolate, milk chocolate, semisweet choco
 
 ## White chocolate
 Chocolate made with cocoa butter, sugar, milk, emulsifier, vanilla and sometimes other flavorings. It does not contain any non-fat ingredients from the cacao bean and has therefore an off-white color. 
+![](https://www.wholesomeyum.com/wp-content/uploads/2016/10/wholesomeyum_sugar-free-white-chocolate-bars-low-carb-gluten-free.jpg)
