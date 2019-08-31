@@ -4,7 +4,7 @@
 
 
 |machanical components  | electrical components     |
-|.......................|...........................|
+|-----------------------|---------------------------|
 | Servo motor           |Machine control using HMI. |
 | A.C. motor            |  P.L.C control panel board| http://www.bkaymachineworks.com/confectionery-machines-spares.html
 |Sheet Metal            |                           |
