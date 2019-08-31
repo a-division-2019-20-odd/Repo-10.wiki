@@ -11,6 +11,7 @@ Reasons for wrapping food (in this case chocolate) is because
 ![](http://atp-packaging.com/wp-content/uploads/packaging_bombones_4.jpg)
 fig g . small wrapped chocolate in a box [3]
 
+
 ![](https://images-na.ssl-images-amazon.com/images/I/81V1OYOv4ML._SX679_.jpg)
 fig e . a popular way of wrapping a chocolate bar [4]
 
