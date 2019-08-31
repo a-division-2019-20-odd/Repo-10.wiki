@@ -25,5 +25,4 @@
 
 [10]https://www.mpja.com/400mm-X-8-mm-Single-Start-Leadscrew-Set/productinfo/32396%20HD/
 
-[11] https://www.shutterstock.com/?
-kw=shutterstock%20com&gclid=CjwKCAjwtajrBRBVEiwA8w2Q8CnOt6AFLMwFf73VuziLbMpFiGRRaQlxcZlUSWhKlrPNpJln0mKHGhoCxl0QAvD_BwE&gclsrc=aw.ds
+[11] https://www.shutterstock.com
