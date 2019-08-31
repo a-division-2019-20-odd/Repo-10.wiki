@@ -23,11 +23,18 @@ leadscrew (or lead screw), also known as a power screw or translation screw, is 
 
 
 AC motor is an electric motor driven by an alternating current (AC)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ac-elektromotor-robuster-asynchronmotor.jpg/220px-Ac-elektromotor-robuster-asynchronmotor.jpg)[10]
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ac-elektromotor-robuster-asynchronmotor.jpg/220px-Ac-elektromotor-robuster-asynchronmotor.jpg)[10] 
 
 
  servo-motor has a squirrel cage rotor and a field consisting of two windings:
 a constant-voltage (AC) main winding.
 a control-voltage (AC) winding in quadrature (i.e., 90 degrees phase shifted) with the main winding so as to produce a rotating magnetic field. Reversing phase makes the motor reverse.
+
+
+
+
+HMI 
+A Human-Machine Interface (HMI) is a user interface or dashboard that connects a person to a machine, system, or device. While the term can technically be applied to any screen that allows a user to interact with a device, HMI is most commonly used in the context of an industrial process. 11 https://www.inductiveautomation.com/resources/article/what-is-hmi
+![](https://www.inductiveautomation.com/blog/sites/default/files/2018-11/What%20is%20HMI.jpg)
 
 
