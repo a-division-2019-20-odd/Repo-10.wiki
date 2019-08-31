@@ -1,12 +1,14 @@
-# Single twist wrapping
+# 1.Single twist wrapping
 
 ![](https://5.imimg.com/data5/OV/JD/MY-2024197/one-single-side-twist-candy-wrapping-machine-500x500.jpg)fif t Single twist wrapper unit.[6]
 
 
-* Servo motor drive for paper feeding.
-* Machine control in HMI.
-* P.L.C control panel board.
-* A.C. drive provided.    http://www.bkaymachineworks.com/confectionery-machines-spares.html
+|machanical components  | electrical components     |
+|.......................|...........................|
+| Servo motor           |Machine control using HMI. |
+| A.C. motor            |  P.L.C control panel board| http://www.bkaymachineworks.com/confectionery-machines-spares.html
+|Sheet Metal            |                           |
+|leadscrew              |                           |
 
 ##  PLC
 plc is an incredibly important aspect of any position in industrial automation. By knowing how to accurately and quickly set up and program a PLC one can effectively streamline any industrial process. PLCs require multiple different skills from wiring to networking all the way down to a fundamental understanding of ladder logic systems.
@@ -35,8 +37,6 @@ a constant-voltage (AC) main winding.
 a control-voltage (AC) winding in quadrature (i.e., 90 degrees phase shifted) with the main winding so as to produce a rotating magnetic field. Reversing phase makes the motor reverse.
 
 
-
-
 ## HMI 
 A Human-Machine Interface (HMI) is a user interface allows a person to communicate with the manufacturin machine unit. any screen that allows a user to interact with a device, HMI is most commonly used in the context of an industrial process. 11 https://www.inductiveautomation.com/resources/article/what-is-hmi
 ![](https://www.inductiveautomation.com/blog/sites/default/files/2018-11/What%20is%20HMI.jpg)
@@ -46,6 +46,28 @@ In industrial settings, HMIs can be used to:
 * Track production time, trends, and tags
 * Oversee KPIs
 * Monitor machine inputs and outputs  [11]https://www.inductiveautomation.com/resources/article/what-is-hmi
+
+
+# 2.Chocolate bar wrapping.
+
+![](https://i.ytimg.com/vi/j9anJWGYUEw/hqdefault.jpg)
+fig w choco bar wrapper machine [12]** https://www.youtube.com/watch?v=j9anJWGYUEw
+
+
+
+This project uses concepts of kinematics, dynamics, 3D modeling, toleranceanalysis, 
+material selection, manufacturing techniques, and design of components. 
+ all of these concepts together solve the problem of wrapping our chocolate . This project will encompass the design, manufacturing of a prototype, and
+optimization of the chocolate bar wrapping machine in hopes that the price of manufacturing of 
+chocolate bars can be reduced.
+
+ Drawing
+The following figures depict the general gear, pulley, and axle layout. The colored letters label
+the gears, the black letters label the shafts
+
+[13]https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
+
+
 
 
 
