@@ -5,7 +5,7 @@
 
 |machanical components  | electrical components     |
 |-----------------------|---------------------------|
-| Servo motor           |Machine control using HMI. |
+|' Servo motor       '  |Machine control using HMI. |
 | A.C. motor            |  P.L.C control panel board| http://www.bkaymachineworks.com/confectionery-machines-spares.html
 |Sheet Metal            |                           |
 |leadscrew              |                           |
@@ -48,6 +48,8 @@ In industrial settings, HMIs can be used to:
 * Monitor machine inputs and outputs  [11]https://www.inductiveautomation.com/resources/article/what-is-hmi
 
 
+
+
 # 2.Chocolate bar wrapping.
 
 ![](https://i.ytimg.com/vi/j9anJWGYUEw/hqdefault.jpg)
@@ -55,7 +57,7 @@ fig w choco bar wrapper machine [12]** https://www.youtube.com/watch?v=j9anJWGYU
 
 
 
-This project uses concepts of kinematics, dynamics, 3D modeling, toleranceanalysis, 
+This project uses concepts of kinematics, dynamics, 3D modeling, toleranceanalysis , 
 material selection, manufacturing techniques, and design of components. 
  all of these concepts together solve the problem of wrapping our chocolate . This project will encompass the design, manufacturing of a prototype, and
 optimization of the chocolate bar wrapping machine in hopes that the price of manufacturing of 
@@ -66,6 +68,15 @@ The following figures depict the general gear, pulley, and axle layout. The colo
 the gears, the black letters label the shafts
 
 [13]https://ideaexchange.uakron.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1533&context=honors_research_projects
+
+
+
+
+
+
+
+
+
 
 
 
