@@ -14,7 +14,13 @@ fig g . small wrapped chocolate in a box [3]
 
 ![](https://images-na.ssl-images-amazon.com/images/I/81V1OYOv4ML._SX679_.jpg)
 
-|fig e . a popular way of wrapping a chocolate bar [4]|
+fig e . a popular way of wrapping a chocolate bar [4]
+
+
+![](https://i.ytimg.com/vi/cKNey-jhric/hqdefault.jpg)
+fig r . single twist wrap for smaller size confectionary [5]
+
+
 
 
 
