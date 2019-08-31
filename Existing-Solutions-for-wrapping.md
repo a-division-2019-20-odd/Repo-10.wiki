@@ -17,3 +17,8 @@ heet Metal is used in fabricating rollers and conveyors and finally in assemblin
 
 leadscrew (or lead screw), also known as a power screw or translation screw, is a screw used as a linkage in a machine, to translate turning motion into linear motion. ... Common applications are linear actuators, machine slides (such as in machine tools), vises, presses, and jacks.
 ![](https://www.mpja.com/images/32396-1.jpg)[9]
+
+
+
+AC motor is an electric motor driven by an alternating current (AC)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ac-elektromotor-robuster-asynchronmotor.jpg/220px-Ac-elektromotor-robuster-asynchronmotor.jpg)[10]
