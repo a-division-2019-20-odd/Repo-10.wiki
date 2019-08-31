@@ -7,3 +7,11 @@
 * Machine control in HMI.
 * P.L.C control panel board.
 * A.C. drive provided.
+
+
+Programming a PLC is an incredibly important aspect of any position in industrial automation. By knowing how to accurately and quickly set up and program a PLC one can effectively streamline any industrial process. PLCs require multiple different skills from wiring to networking all the way down to a fundamental understanding of ladder logic systems.
+![](https://image.shutterstock.com/image-photo/plc-programable-logic-controler-this-260nw-748502899.jpg)
+
+heet Metal is used in fabricating rollers and conveyors and finally in assembling
+
+leadscrew (or lead screw), also known as a power screw or translation screw, is a screw used as a linkage in a machine, to translate turning motion into linear motion. ... Common applications are linear actuators, machine slides (such as in machine tools), vises, presses, and jacks.
