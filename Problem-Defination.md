@@ -29,8 +29,8 @@ users: labourers
 
 Obtain the information through basic survey and customer interaction and arrive at requirements:
 
-|observation from lt servey      |  requirements|
-|due to busy schedule of the laboureres they tend to use the machine roughly | machine should not have any sharp edges,and 
-   has to tough|
-|not everyone has technical knowledge | the machine has to be user friendly|
-|the machine has to be affordable to the users | low cost |
+|observation from Lit. servey                |                 requirements                                          |
+|--------------------------------------------|-----------------------------------------------------------------------|
+|due to busy schedule of the labourers they tend to use the machine roughly | machine should not have any sharp edges|
+|not everyone has technical knowledge        | the machine has to be user friendly|
+|the machine has to be affordable to the users | low cost                                                    |
