@@ -60,10 +60,10 @@ Priority among various objectives is set through a technique called Pairwise Com
 |------------|-------------|-------------|-----------|--------------|----------|-------------------|--------|
 | Easy to Use|   ***       | 0           | 0         | 1            | 1       |   1                |    3     | 
 |Portability | 1           |***          |1          | 1            | 1        | 1                 |   5  |
-|Automatic   | 1           |0            |***        | 1            | 1        |  1                | 4
-|wrapping chocolate| 1     |1            |1          |***           |   1      |1 |
-|tightly wrap |1            |1           |1          |1              |***       | 1 |
-|speed of production|0      |0          |0           |0              |0         |***|
+|Automatic   | 1           |0            |***        | 1            | 1        |  1                | 4     |
+|wrapping chocolate| 1     |1            |1          |***           |   1      |1 |                | 5    |
+|tightly wrap |1            |1           |1          |1              |***       | 1 |              |5      |
+|speed of production|0      |0          |0           |0              |0         |***|              | 0     |
 
 ***
 ## Rank the objectives in order of decreasing value of importance and the list is as follows:
