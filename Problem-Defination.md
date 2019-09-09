@@ -1,3 +1,16 @@
+NEED STATEMENT:
+--------------------------------------------------------------------------------------------------------------------------
+A small scale labourers union wants the retired labourers to be self employed . it is now looking for a chocolate wrapping machine
+--------------------------------------------------------------------------------------------------------------------------
+need statement :chocolate wrapping machine
+
+designers : Jawad , Neha ,kavan, danish 
+
+clients: labourers union
+
+users: labourers
+-------------------------------------------------------------------------------------------------------------------------
+
 |                               Questions                               | Answer             |objective/function/constraint|
 |-----------------------------------------------------------------------|--------------------|-----------------------------|                             
 | Do you want the machine to be portable?                               |    yes, certainly  |       Objective             |
@@ -17,6 +30,6 @@
 Obtain the information through basic survey and customer interaction and arrive at requirements:
 
 |observation from lt servey | requirements|
-|||
-|||
-|||
+|due to busy schedule of the laboureres they tend to use the machine roughly|machine should not have any sharp edges,and has to tough|
+|not everyone has technical knowledge|the machine has to be user friendly|
+|the machine has to be affordable to the users|low cost |
