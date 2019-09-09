@@ -80,7 +80,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 6. speed of production
 
-problem defination 1,1 ; designe a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production .
+**problem defination 1,1 ; designe a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production . **
 
 
 ***
