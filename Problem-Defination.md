@@ -40,7 +40,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 ***
 01. Portability
 
-02. Automatic
+02.  semi automatic
 
 03. wrapping chocolate with Good Quality wrapper
 
@@ -80,11 +80,11 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 6. speed of production
 
-**problem definition 1,1 ; design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production . **
+**problem definition 1,1 ; design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , semi automatic , with single speed of production . **
 
 
 ***
-## constrains 
+## constraints 
 
 01. Budget should be constrained to Rs 5000.
 
