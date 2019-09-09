@@ -74,7 +74,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 3.  portability
 
- 4. automatic
+4. Semi automatic
 
 5. easy to use
 
