@@ -2,13 +2,13 @@ NEED STATEMENT:
 --------------------------------------------------------------------------------------------------------------------------
 A small scale labourers union wants the retired labourers to be self employed . It is now looking for a chocolate wrapping machine.
 --------------------------------------------------------------------------------------------------------------------------
-need statement :chocolate wrapping machine
+Need statement :chocolate wrapping machine
 
-designers : Jawad , Neha ,kavan, danish 
+Designers : Jawad , Neha ,kavan, danish 
 
-clients: labourers union
+Clients: labourers union
 
-users: labourers
+Users: labourers
 -------------------------------------------------------------------------------------------------------------------------
 
 |                               Questions                               | Answer             |objective/function/constraint|
