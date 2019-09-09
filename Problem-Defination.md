@@ -15,13 +15,13 @@ users: labourers
 |-----------------------------------------------------------------------|--------------------|-----------------------------|                             
 | Do you want the machine to be portable?                               |    yes, certainly  |       Objective             |
 | Do you want it to be automatic or manual?                             |    Automatic       |       Function              |
-| Whats is your budget?                                                 | within Rs 3000     |       Constraint            |
+| Whats is your budget?                                                 | within Rs 5000     |       Constraint            |
 | What should the dimensions of the choco bar wrapping  be?                      |10  5  2 cm       |       Constraint            |
 | What size do you want the machine to be?                              |3  3   2  ft       |       Constraint            |
 | What shape do you want the wrappers in  to be in?                             | Rectangular   |       Constraint            |
 | Any special feature needed?                                           |should notify when the wrapper is complete.|Function  |
-| do you want machine to have direct ac current or battery powerd        | battery powered|       fuction              |
- |should th e machine be easily operated by common man|yes |function |
+| do you want machine to have direct ac current or battery powered        | battery powered|       fuction              |
+ |should the machine be easily operated by common man|yes |function |
 |what should be the quality of paper|good,reliable | objective|
 |do you want the machine to be user friendly|yes|objective|
 
@@ -29,7 +29,7 @@ users: labourers
 
 Obtain the information through basic survey and customer interaction and arrive at requirements:
 
-|observation from Lit. servey                |                 requirements                                          |
+|observation from Lit. survey                |                 requirements                                          |
 |--------------------------------------------|-----------------------------------------------------------------------|
 |due to busy schedule of the labourers they tend to use the machine roughly | machine should not have any sharp edges|
 |not everyone has technical knowledge        | the machine has to be user friendly|
@@ -97,7 +97,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 06. The machine works for 1 hour on battery.
 
 
-  Problem Definition 1.2 :"designe a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Bugdet must cost under 5000 Rs.Th size of the machine must be 5 2 2ft  with wrapper size of 5 2 5.The machine should work 1 hour on battery." 
+  Problem Definition 1.2 :"designe a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Bugdet must cost under 5000 Rs.Th size of the machine must be 5 2 2 ft  with wrapper size of 5 2 5.The machine should work 1 hour on battery." 
 ***
 
 
