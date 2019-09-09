@@ -48,7 +48,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 05. tightly wrapping chocolate
 
-06. speed of production is single speed
+06. single speed production 
 
 
 ***  
@@ -78,7 +78,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 5. easy to use
 
-6. speed of production
+6. single speed production
 
 **problem definition 1,1 ; design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , semi automatic , with single speed of production . **
 
