@@ -78,4 +78,18 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 5. easy to use
 
-6. spped of production
+6. speed of production
+
+***
+## constrains 
+
+01. Budget should be constrained to Rs 3000.
+
+02. The size of the machine should be  5 2 2  ft.
+ 
+03. The shape of the wrapper should be rectangular only.
+
+05. machine size has to be 5 5 5
+
+06. The machine has to work more than 4 hours with one-time charge.
+
