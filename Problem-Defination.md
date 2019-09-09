@@ -40,15 +40,15 @@ Obtain the information through basic survey and customer interaction and arrive 
 ***
 01. Portability
 
-02.  semi automatic
+02. Semi automatic
 
 03. wrapping chocolate with Good Quality wrapper
 
 04. Easy to use
 
-05. tightly wrapping chocolate
+05. Tightly wrapping chocolate
 
-06. single speed production 
+06. Single speed production 
 
 
 ***  
@@ -68,19 +68,19 @@ Priority among various objectives is set through a technique called Pairwise Com
 ***
 ## Rank the objectives in order of decreasing value of importance and the list is as follows:
 ***
-1. wrapping chocolate
+1. Wrapping chocolate
 
-2.  tightly wrap
+2. Tightly wrap
 
-3.  portability
+3.  Portability
 
 4. Semi automatic
 
-5. easy to use
+5. Easy to use
 
-6. single speed production
+6. Single speed production
 
-**problem definition 1,1 ; design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , semi automatic , with single speed of production . **
+**problem definition 1,1 ; Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , semi automatic , with single speed of production . **
 
 
 ***
@@ -97,7 +97,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 06. The machine works for 1 hour on battery.
 
 
-  Problem Definition 1.2 :"design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery." 
+  Problem Definition 1.2 :"Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery." 
 ***
 
 
