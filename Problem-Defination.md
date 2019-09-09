@@ -88,16 +88,16 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 01. Budget should be constrained to Rs 5000.
 
-02. The size of the machine should be  5 2 2  ft.
+02. The size of the machine should be  5x2x2  ft.
  
 03. The shape of the wrapper should be rectangular only.
 
-05. Wrapper size has to be 5 2 5.
+05. Wrapper size has to be 5x2x5 cm.
 
 06. The machine works for 1 hour on battery.
 
 
-  Problem Definition 1.2 :"design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5*2*2 ft  with wrapper size of 5*2*5.The machine should work 1 hour on battery." 
+  Problem Definition 1.2 :"design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery." 
 ***
 
 
