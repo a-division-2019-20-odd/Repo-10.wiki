@@ -1,6 +1,6 @@
 NEED STATEMENT:
 --------------------------------------------------------------------------------------------------------------------------
-A small scale labourers union wants the retired labourers to be self employed . it is now looking for a chocolate wrapping machine
+A small scale labourers union wants the retired labourers to be self employed . It is now looking for a chocolate wrapping machine.
 --------------------------------------------------------------------------------------------------------------------------
 need statement :chocolate wrapping machine
 
@@ -20,7 +20,7 @@ users: labourers
 | What size do you want the machine to be?                              |3  3   2  ft       |       Constraint            |
 | What shape do you want the wrappers in  to be in?                             | Rectangular   |       Constraint            |
 | Any special feature needed?                                           |should notify when the wrapper is complete.|Function  |
-| do you want machine to have direct ac current or battery powered        | battery powered|       fuction              |
+| do you want machine to have direct ac current or battery powered        | battery powered|       function              |
  |should the machine be easily operated by common man|yes |function |
 |what should be the quality of paper|good,reliable | objective|
 |do you want the machine to be user friendly|yes|objective|
@@ -56,7 +56,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 ***
 Priority among various objectives is set through a technique called Pairwise Comparison Chart(PCC):
 ***
-| Objectives | Easy to Use | Portability | Automatic | wrapping | tightly wrap |  speed of producton| score |
+| Objectives | Easy to Use | Portability | Automatic | wrapping | tightly wrap |  speed of production| score |
 |------------|-------------|-------------|-----------|--------------|----------|-------------------|--------|
 | Easy to Use|   ***       | 0           | 0         | 1            | 1       |   1                |    3     | 
 |Portability | 1           |***          |1          | 1            | 1        | 1                 |   5  |
@@ -80,7 +80,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 6. speed of production
 
-**problem defination 1,1 ; designe a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production . **
+**problem definition 1,1 ; design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production . **
 
 
 ***
@@ -92,12 +92,12 @@ Priority among various objectives is set through a technique called Pairwise Com
  
 03. The shape of the wrapper should be rectangular only.
 
-05. Wrapper size has to be 5 2 5
+05. Wrapper size has to be 5 2 5.
 
 06. The machine works for 1 hour on battery.
 
 
-  Problem Definition 1.2 :"designe a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Bugdet must cost under 5000 Rs.Th size of the machine must be 5 2 2 ft  with wrapper size of 5 2 5.The machine should work 1 hour on battery." 
+  Problem Definition 1.2 :"design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5*2*2 ft  with wrapper size of 5*2*5.The machine should work 1 hour on battery." 
 ***
 
 
@@ -105,8 +105,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 Establish Functions:
 ***
-01. indication of end of process with sound and light.
-02. fast production .
-03. 
+01. Indication of end of process with sound and light.
+02. Fast production . 
 
 ***
