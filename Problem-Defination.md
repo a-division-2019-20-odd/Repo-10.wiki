@@ -63,4 +63,4 @@ Priority among various objectives is set through a technique called Pairwise Com
 |Automatic   | 1           |0            |***        | 1            | 1        |  1|
 |wrapping chocolate| 1     |1            |1          |***           |   1      |1 |
 |tightly wrap |1            |1           |1          |1              |***       | 1 |
-||speed of production|0|0|0|0|
+|speed of production|0      |0          |0           |0              |0         |***|
