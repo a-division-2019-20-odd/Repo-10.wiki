@@ -56,12 +56,11 @@ Obtain the information through basic survey and customer interaction and arrive 
 ***
 Priority among various objectives is set through a technique called Pairwise Comparison Chart(PCC):
 ***
-| Objectives | Easy to Use | Portability | Automatic | wrapping | Score |  
-|------------|-------------|-------------|-----------|--------------|-------|
-| Easy to Use|   ***       | 0           | 0         | 1            | 1     |
-|Portability | 1           |***          |1          | 1            | 3     |
-|Automatic   | 1           |0            |***        | 1            | 2     |
-|wrapping chocolate| 1          |1            |1         |***           | 3     |
-|wrapping chocolate|1|1|1|1|1|
-|tightly wrap |1|1|1|1|1|
-|speed of production|0|0|0|0|
+| Objectives | Easy to Use | Portability | Automatic | wrapping | tightly wrap |  speed of producton|
+|------------|-------------|-------------|-----------|--------------|----------|-------------------|
+| Easy to Use|   ***       | 0           | 0         | 1            | 1       |   1|
+|Portability | 1           |***          |1          | 1            | 1        | 1|
+|Automatic   | 1           |0            |***        | 1            | 1        |  1|
+|wrapping chocolate| 1     |1            |1          |***           |   1      |1 |
+|tightly wrap |1            |1           |1          |1              |***       | 1 |
+||speed of production|0|0|0|0|
