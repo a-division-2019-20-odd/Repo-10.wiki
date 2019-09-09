@@ -103,3 +103,10 @@ problem defination 1,1 ; designe a chocolate wrapping machine which tightly wrap
 
 
 
+Establish Functions:
+***
+01. indication of end of process with sound and light.
+02. fast production .
+03. 
+
+***
