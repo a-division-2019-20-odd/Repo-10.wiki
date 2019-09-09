@@ -91,5 +91,12 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 05. machine size has to be 5 5 5
 
-06. The machine has to work more than 4 hours with one-time charge.
+06. The machine has to work more than 10 hours with one-time charge.
+
+
+  Problem Definition:""
+***
+
+
+
 
