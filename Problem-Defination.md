@@ -19,7 +19,7 @@ users: labourers
 | What should the dimensions of the choco bar wrapping  be?                      |10  5  2 cm       |       Constraint            |
 | What size do you want the machine to be?                              |3  3   2  ft       |       Constraint            |
 | What shape do you want the wrappers in  to be in?                             | Rectangular   |       Constraint            |
-| Any special feature needed?                                           |should notify when the bag is complete.|Function  |
+| Any special feature needed?                                           |should notify when the wrapper is complete.|Function  |
 | do you want machine to have direct ac current or battery powerd        | battery powered|       fuction              |
  |should th e machine be easily operated by common man|yes |function |
 |what should be the quality of paper|good,reliable | objective|
