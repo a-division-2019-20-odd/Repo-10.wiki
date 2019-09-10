@@ -107,5 +107,7 @@ Establish Functions:
 ***
 01. Indication of end of process with sound and light.
 02. Fast production . 
-
+03. Coloring of wrapper.
+04. Printing on the wrapper.
+05. Final packing of chocolate.
 ***
