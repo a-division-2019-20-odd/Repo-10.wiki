@@ -114,5 +114,5 @@ Establish Functions:
 
 
 
-Problem definition 1.3 :"Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery. It should have fast production which alerts with a sound and light once the process is over.It should also be able to print on the wrapper as well as final packing of chocolate must be done by it.
+Problem definition 1.3 :Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery. It should have fast production which alerts with a sound and light once the process is over.It should also be able to print on the wrapper as well as final packing of chocolate must be done by it.
 ***
