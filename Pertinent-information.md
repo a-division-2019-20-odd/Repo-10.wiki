@@ -38,7 +38,10 @@ fig e . a popular way of wrapping a chocolate bar [4]
 ![](https://i.ytimg.com/vi/cKNey-jhric/hqdefault.jpg)
 fig r . single twist wrap for smaller size confectionary [5]
 
-# 1.Single twist wrapping
+--------------------------------------------------------------------------------------------------------------------------
+
+# 4. Existing Solutions for wrapping
+## 1.Single twist wrapping
 
 ![](https://5.imimg.com/data5/OV/JD/MY-2024197/one-single-side-twist-candy-wrapping-machine-500x500.jpg)fif t Single twist wrapper unit.[6]
 
