@@ -147,3 +147,23 @@ BLACK BOX MODEL
 |6.         |
 |7.          |
 |8.          |
+***
+2.2.1 FUNCTION TREE
+
+
+
+
+***
+2.3.2 GLASS BOX
+
+
+
+
+*****
+2.3.3 MORPHOLOGICAL CHART
+|FUNCTION  | Mean 1  | Mean 2| Mean 3| Mean4|
+|---------|-----------|------|-------|-----------|
+|1.       |           |      |       |           |
+|2.          |        |        |     |           |
+|3.             |          |        |            |
+|4.             |        |         |             |
