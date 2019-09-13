@@ -133,3 +133,12 @@ Problem definition 2.1:
 
 
 BLACK BOX MODEL
+
+
+
+***
+2.3 FUNCTION OF SYSTEM
+|1.          |5.      |
+|2.          |6.      |
+|3.          |7.       |
+|4.          |8.       |
