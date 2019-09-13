@@ -161,7 +161,8 @@ BLACK BOX MODEL
 
 *****
 2.3.3 MORPHOLOGICAL CHART
-|FUNCTION  | Mean 1  | Mean 2| Mean 3| Mean 4    |
+
+|FUNCTION | Mean 1    |Mean 2| Mean 3| Mean 4    |
 |---------|-----------|------|-------|-----------|
 |1.       |           |      |       |           |
 |2.       |           |      |       |           |
