@@ -94,7 +94,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 05. Wrapper size has to be 5x2x5 cm.
 
-06. The machine works for 1 hour on battery.
+06. The machine works for 4 hour on battery.
 
 
   Problem Definition 1.2 :"Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery." 
@@ -106,15 +106,16 @@ Priority among various objectives is set through a technique called Pairwise Com
 Establish Functions:
 ***
 01. Indication of end of process with sound and light.
-02. fast production . 
+02. dc/ac powered . 
 03. detecting chocolate to be wrapped.
 04. Printing on the wrapper.
 05. Final packing of chocolate.
+06. process of wrapping is automatic.
 ***
 
 
 
-Problem definition 1.3 :Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 2x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery.it must detect the chocolate to be wrapped and have fast  production which alerts with a sound and light once the process is over.It should also be able to print on the wrapper as well as final packing of chocolate must be done by it.
+Problem definition 1.3 :Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 2x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 4 hour on battery.it must detect the chocolate to be wrapped and have fast  production which alerts with a sound and light once the process is over.It should also be able to print on the wrapper as well as final packing of chocolate must be done by it.
 ***
 
 
