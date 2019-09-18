@@ -48,7 +48,7 @@ BLACK BOX MODEL
 
 |FUNCTION | Mean 1    |Mean 2| Mean 3| Mean 4    |
 |---------|-----------|------|-------|-----------|
-|1.       |           |      |       |           |
+|1. input of choco bar |robotic arm|conveyor belt  |----| by hand  |
 |2.       |           |      |       |           |
 |3.       |           |      |       |           |
 |4.       |           |      |       |           |
