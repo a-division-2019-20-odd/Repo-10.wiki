@@ -3,12 +3,16 @@ Problem definition :Design a chocolate wrapping machine which tightly wraps the 
 
 
 ***
-| INPUTS      |  OUTPUTS   |
+| USER INPUTS      |  SYSTEM OUTPUTS   |
 |---------------|------------|
-|1.Electricity           |  1.conveyer belt,light,sound          |
-|2.chocolate wrapper, chocolate bar            |  2. chocolate bar in process       |
-|3. press button           | 3.input taken to start wrapping      |
-|            | 4.wrapped chocolate bar           |
+|1.Switch on machine          |  1.machine starts       |
+|2. mannualy place bar              |  2. accepts chocolate bar      |
+|          | 3.detects chocolate bar on belt using ir    |
+|            | 4.positioning of bar in wraping foil taken care of by a retaining holders          |
+|           | 5. air is sucked out of the wrapping packet|
+|            |6. sealing the wrapping packet|
+|           |7.indicate end of process       |
+|          |8.give out wrapped chocolate bar    |
 ***
 
 
