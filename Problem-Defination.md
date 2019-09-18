@@ -46,9 +46,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 04. Easy to use
 
-05. Tightly wrapping chocolate
-
-06. Single speed production 
+05. Tightly wrapping chocolate 
 
 
 ***  
