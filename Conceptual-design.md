@@ -6,9 +6,9 @@ Problem definition :Design a chocolate wrapping machine which tightly wraps the 
 | INPUTS      |  OUTPUTS   |
 |---------------|------------|
 |1.Electricity           |  1.conveyer belt,light,sound          |
-|2.chocolate wrapper, chocolate bar            |  2.  wrapped chocolate bar       |
+|2.chocolate wrapper, chocolate bar            |  2. chocolate bar in process       |
 |3. press button           | 3.input taken to start wrapping      |
-|4.            | 4.           |
+|            | 4.wrapped chocolate bar           |
 ***
 
 
