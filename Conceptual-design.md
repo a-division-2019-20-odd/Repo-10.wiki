@@ -36,9 +36,9 @@ https://user-images.githubusercontent.com/54520539/65222922-b4f39280-dadd-11e9-8
 *****
 2.3.3 MORPHOLOGICAL CHART
 
-|FUNCTION | Mean 1    |Mean 2| Mean 3| Mean 4    |
+|FUNCTION | Mean 1    |Mean 2| Mean 3| Mean 4  |
 |---------|-----------|----——|-------|-----------|
-|1. input of choco bar |robotic arm|conveyor belt  |----| by hand  |
-|2.air suction   | air vaccum mortor |  air vaccum mortor |— - ——— —    |  ——  —  -   -  |
-|3.  sealing   |  glue       |      |       |           |
-|4.       |           |      |       |           |
+| 1. input of choco bar | robotic arm|conveyor belt  |-—--| by hand  |
+| 2.air suction | air vaccum mortor |  air vaccum mortor |— - ——— —    |  ——  —  -   -  |
+| 3.  sealing   |  glue   |      |       |           |
+| 4.       |           |      |       |           |
