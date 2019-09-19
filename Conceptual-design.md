@@ -28,9 +28,7 @@ https://user-images.githubusercontent.com/54520539/65224138-377d5180-dae0-11e9-9
 
 ***
 2.3.2 GLASS BOX
-
-![](https://user-images.githubusercontent.com/54520539/65224246-6a274a00-dae0-11e9-94cc-b8de88c43f77.jpg)
-
+![](https://user-images.githubusercontent.com/54679191/65226844-3c90cf80-dae5-11e9-8df5-40a14ace54a9.JPG)
 
 
 *****
