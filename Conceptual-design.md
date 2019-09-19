@@ -12,7 +12,6 @@ Problem definition :Design a chocolate wrapping machine which tightly wraps the 
 |           | 5. air is sucked out of the wrapping packet|
 |            |6. sealing the wrapping packet|
 |           |7.indicate end of process       |
-
 |          |8.give out wrapped chocolate bar    |
 ***
 
