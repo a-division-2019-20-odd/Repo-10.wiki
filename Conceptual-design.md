@@ -38,7 +38,7 @@ https://user-images.githubusercontent.com/54520539/65224138-377d5180-dae0-11e9-9
 
 |FUNCTION              | Mean 1            |Mean 2               | Mean 3  | Mean 4    |
 |----------------------|-------------------|---------------------|---------|-----------|
-| 1.input of choco bar | robotic arm       |conveyor belt        | by hand |           |
-| 2.air suction        | air vaccum mortor |  air vaccum mortor  |         |           |
+| 1.input of choco bar | robotic arm       |conveyor belt        | by hand | by hand          |
+| 2.air suction        | air vaccum mortor |  air vaccum mortor  |         |    -----       |
 | 3.  sealing          |  glue             |  current carrying copper wire to seal   | applying press at the ends  |------         |
-| 4. wrapping of small box containing the  choco bars    |  foil packets used  |  vertical foil stand     |  Two horizontal foil stands                 |               
+| 4. wrapping of small box containing the  choco bars    |  foil packets used  |  vertical foil stand     |  Two horizontal foil stands             |               
