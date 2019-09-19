@@ -21,17 +21,6 @@ BLACK BOX MODEL
 
 
 ***
-2.3 FUNCTION OF SYSTEM
-|----------------------|
-|1.          |
-|2.          |
-|3.          |
-|4.          |
-|5.         |
-|6.         |
-|7.          |
-|8.          |
-***
 2.2.1 FUNCTION TREE
 
 
@@ -47,8 +36,8 @@ BLACK BOX MODEL
 2.3.3 MORPHOLOGICAL CHART
 
 |FUNCTION | Mean 1    |Mean 2| Mean 3| Mean 4    |
-|---------|-----------|------|-------|-----------|
+|---------|-----------|----——|-------|-----------|
 |1. input of choco bar |robotic arm|conveyor belt  |----| by hand  |
-|2.       |           |      |       |           |
-|3.       |           |      |       |           |
+|2.air suction   | air vaccum mortor |  air vaccum mortor |— - ——— —    |  ——  —  -   -  |
+|3.  sealing   |  glue       |      |       |           |
 |4.       |           |      |       |           |
