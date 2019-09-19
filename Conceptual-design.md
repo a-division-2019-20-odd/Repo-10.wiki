@@ -24,7 +24,7 @@ BLACK BOX MODEL
 ***
 2.2.1 FUNCTION TREE
 
-https://user-images.githubusercontent.com/54520539/65222922-b4f39280-dadd-11e9-8838-f0f03d4c3fdc.png
+https://user-images.githubusercontent.com/54520539/65224138-377d5180-dae0-11e9-94bb-b74b329ad4ca.png
 
 
 ***
