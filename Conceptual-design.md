@@ -12,12 +12,13 @@ Problem definition :Design a chocolate wrapping machine which tightly wraps the 
 |           | 5. air is sucked out of the wrapping packet|
 |            |6. sealing the wrapping packet|
 |           |7.indicate end of process       |
+
 |          |8.give out wrapped chocolate bar    |
 ***
 
 
 BLACK BOX MODEL
-
+![](https://user-images.githubusercontent.com/54520539/65221741-4281b300-dadb-11e9-98ec-75371e8874a2.jpg)
 
 
 ***
