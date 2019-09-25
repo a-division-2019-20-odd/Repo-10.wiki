@@ -1,25 +1,25 @@
 Problem definition :Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 2x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 4 hour on battery.it must detect the chocolate to be wrapped and have fast  production which alerts with a sound and light once the process is over.It should also be able to print on the wrapper as well as final packing of chocolate must be done by it.
 ***
-
-
+Input process
+|1.supplying electricity|             |
+|2.switching on machine|             |
+|                     |3. machine starts|
+|4.input the chocolate bar|5.accept the chocolate bar|
+|               |detects chocolate bar|
+|                |positioning: retain the bar in place using holder   |
 ***
 
-|machine on        |                  |
-| USER INPUTS      |  SYSTEM OUTPUTS  |
-|------------------|------------------|
-|1.Switch on machine|          |
-|2. mannualy place bar |  1. machine starts |   
-|          |     2. accepts chocolate bar   | 
-|            | 3.detects chocolate bar using sensor |
-|           |   4.positioning of bar in wraping foil taken care of by a retaining holder |
-|           |                           |
-|            | 5. air is sucked out of the wrapping packet||
-|           |6. sealing the wrapping packet |       |
-| 3.switch off machine  |7.indicate end of process| 
-|                       | 8.give out wrapped chocolate bar|   
-***
+Processing
+|    |holding wrapper in place without shaking|
+|    |  the chocolate is sealed in foil, airtight|
+|    |cuting of  the wrapper foil|
+|    | indicate end to user|
 
-
+despensing
+|  |carry the chocolate|
+|  |transfer|
+|  |final wrapping of box containing chocolate bar|
+|  |alert the user|
 
 BLACK BOX MODEL
 ![](https://user-images.githubusercontent.com/54520539/65221741-4281b300-dadb-11e9-98ec-75371e8874a2.jpg)
