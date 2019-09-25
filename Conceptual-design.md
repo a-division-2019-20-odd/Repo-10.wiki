@@ -5,15 +5,15 @@ Problem definition :Design a chocolate wrapping machine which tightly wraps the 
 ***
 
 |machine on        |                  |
-| USER INPUTS      |  SYSTEM OUTPUTS   |
-|-----------------|------------|
-|1.Switch on machine |          |
-|2. mannualy place bar |  1. machine starts |    |
-|          |     2. accepts chocolate bar   |  |
-|            | 3.detects chocolate bar using sensor ||
+| USER INPUTS      |  SYSTEM OUTPUTS  |
+|------------------|------------------|
+|1.Switch on machine|          |
+|2. mannualy place bar |  1. machine starts |   
+|          |     2. accepts chocolate bar   | 
+|            | 3.detects chocolate bar using sensor |
 
-|           |   4.positioning of bar in wraping foil taken care of by a retaining holder    |
-|           ||
+|           |   4.positioning of bar in wraping foil taken care of by a retaining holder |
+|           |                           |
 |            | 5. air is sucked out of the wrapping packet||
 |           |6. sealing the wrapping packet |       |
 | 3.switch off machine  |7.indicate end of process| 
