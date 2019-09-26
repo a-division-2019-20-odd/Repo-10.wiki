@@ -30,13 +30,12 @@ BLACK BOX MODEL
 
 ***
 2.2.1 FUNCTION TREE
-
-https://user-images.githubusercontent.com/54520539/65224138-377d5180-dae0-11e9-94bb-b74b329ad4ca.png
+![](https://user-images.githubusercontent.com/54520539/65660717-2e92ff80-e04d-11e9-9b3e-d6c6ab52c8c2.png)
 
 
 ***
 2.3.2 GLASS BOX
-![](https://user-images.githubusercontent.com/54679191/65226844-3c90cf80-dae5-11e9-8df5-40a14ace54a9.JPG)
+![](
 
 
 *****
