@@ -4,12 +4,12 @@ Input process
 
 |user input               | machine output                                    |
 |-------------------------|---------------------------------------------------|
-|1.supplying electricity  |                                                   |
-|2.switching on machine   |                                                   |
-|                         |3. machine starts                                  |
+|1.supplying electricity  |                       ---                         |
+|2.switching on machine   |                       ---                         |
+|          ---            |3. machine starts                                  |
 |4.input the chocolate bar|5.accept the chocolate bar                         |
-|                         |6.detects chocolate bar                            |
-|                         |7.positioning retain the bar in place using holder |
+|          ---            |6.detects chocolate bar                            |
+|          ---            |7.positioning retain the bar in place using holder |
 ***
 
 Processing
