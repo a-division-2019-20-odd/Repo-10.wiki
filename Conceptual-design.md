@@ -13,7 +13,9 @@ Input process
 ***
 
 Processing
+
 |user input       |machine output|
+|-----------------|--------------|
 |----------       |holding wrapper in place without shaking|
 |-------------    |  the chocolate is sealed in foil, airtight|
 |----  - - -  -   |cuting of  the wrapper foil|
@@ -22,6 +24,7 @@ Processing
 despensing
 
 |user input|machine output|
+|----------|--------------|
 |-----     |carry the chocolate|
 |-----    -|transfer into small box|
 |---      -|final wrapping of box containing chocolate bar|
