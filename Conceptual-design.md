@@ -2,13 +2,13 @@ Problem definition :Design a chocolate wrapping machine which tightly wraps the 
 ***
 Input process 
 |user input               | machine output|
-|------------------     --|------     ----|
-|1.supplying electricity  |-----------------  ---|
-|2.switching on machine   |---     -------|
-|---------------        --|3. machine starts|
+|-------------------------|---------------|
+|1.supplying electricity  |               |
+|2.switching on machine   |               |
+|                         |3. machine starts|
 |4.input the chocolate bar|5.accept the chocolate bar|
-|-------------------------|detects chocolate bar|
-|-------------------------|positioning retain the bar in place using holder |
+|                         |detects chocolate bar|
+|                         |positioning retain the bar in place using holder |
 ***
 
 Processing
