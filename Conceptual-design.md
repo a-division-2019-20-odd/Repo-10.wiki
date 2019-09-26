@@ -44,11 +44,11 @@ BLACK BOX MODEL
 
 |FUNCTION             | Mean 1            |Mean 2               | Mean 3  | Mean 4    |
 |---------------------|-------------------|---------------------|---------|------------|
-| 1.input of choco bar| robotic arm       |conveyor belt        | by hand |  rectangular box|
+| 1.input of choco bar|![](https://image.made-in-china.com/43f34j00GBwQdTuWYARt/Lewansoul-2018-Technology-Invention-High-Quality-Robot-Arm-6-Axis-Arduino-Kit-Robotic-Arm-Arduino.jpg) robotic arm       |conveyor belt        | by hand |  rectangular box|
 |2.sensor            |light sensor      |ir sensor            |touch sensor | colour sensor|
-|3.air suction       |bellows            |  air vaccum pump    |  air vaccume motor|-------------|
+|3.air suction       |bellows            | ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKLpcEH4iX02xFM39061L1P9Bl6g5bRSa3kF5hhL9COdViDNGfbQ) air vaccum pump    |  air vaccume motor|-------------|
 |4. sealing          |  glue             |  current carrying copper wire to seal   | applying press at the ends|heat seal |
 |5. cutting the wrap |    |cut by acrylic sheet with conducting wire during seal| vertical scissor| blade|
-|6.transfer | ramp |conveyor belt |gravitaional force |line contact bearings | |
+|6.transfer | ramp |![](https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-250x250.jpg)conveyor belt |gravitaional force |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3UYUFhMr-t_PhNwc6keOZpFCl-2yi_D3Sq5NJ7F1kEHgoKWxT)line contact bearings | |
 |7.indicators of start|yellow led|blue led|green led|orange led|   
 |8.indicator stop| vibration|buzzer|yellow led| bluetooth module|      
