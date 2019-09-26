@@ -4,30 +4,30 @@ Input process
 
 |user input               | machine output                                    |
 |-------------------------|---------------------------------------------------|
-|1.supplying electricity  |                       ---                         |
-|2.switching on machine   |                       ---                         |
-|          ---            |3. machine starts                                  |
+|1.supplying electricity  |      --------------------                         |
+|2.switching on machine   |      --------------------                         |
+|          ---------------|3. machine starts                                  |
 |4.input the chocolate bar|5.accept the chocolate bar                         |
-|          ---            |6.detects chocolate bar                            |
-|          ---            |7.positioning retain the bar in place using holder |
+|     ------------------- |6.detects chocolate bar                            |
+|     --------------------|7.positioning retain the bar in place using holder |
 ***
 
 Processing
 
 |user input       |machine output|
 |-----------------|--------------|
-|----------       |holding wrapper in place without shaking|
+|-------------    |holding wrapper in place without shaking|
 |-------------    |  the chocolate is sealed in foil, airtight|
-|----  - - -  -   |cuting of  the wrapper foil|
-|---- - - - - - --| indicate end to user|
+|-------------    |cuting of  the wrapper foil|
+|-------------    | indicate end to user|
 
 despensing
 
 |user input|machine output|
 |----------|--------------|
-|-----     |carry the chocolate|
-|-----    -|transfer into small box|
-|---      -|final wrapping of box containing chocolate bar|
+|------    |carry the chocolate|
+|------    |transfer into small box|
+|------    |final wrapping of box containing chocolate bar|
 |------    |alert the user|
 
 ***
