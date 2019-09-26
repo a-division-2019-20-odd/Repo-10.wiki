@@ -2,28 +2,28 @@ Problem definition :Design a chocolate wrapping machine which tightly wraps the 
 ***
 Input process 
 |user input               | machine output|
-|-------------------------|---------------|
-|1.supplying electricity  |---------|
-|2.switching on machine   |-------------|
-|-------------------------|3. machine starts|
+|------------------     --|------     ----|
+|1.supplying electricity  |-----------------  ---|
+|2.switching on machine   |---     -------|
+|---------------        --|3. machine starts|
 |4.input the chocolate bar|5.accept the chocolate bar|
 |-------------------------|detects chocolate bar|
 |-------------------------|positioning retain the bar in place using holder |
 ***
 
 Processing
-|user input|machine output|
-|----------|holding wrapper in place without shaking|
-|-----------|  the chocolate is sealed in foil, airtight|
-|----------|cuting of  the wrapper foil|
-|----------| indicate end to user|
+|user input       |machine output|
+|----------       |holding wrapper in place without shaking|
+|-------------    |  the chocolate is sealed in foil, airtight|
+|----  - - -  -   |cuting of  the wrapper foil|
+|---- - - - - - --| indicate end to user|
 
 despensing
 |user input|machine output|
-|-----|carry the chocolate|
-|------|transfer into small box|
-|----|final wrapping of box containing chocolate bar|
-|------|alert the user|
+|-----     |carry the chocolate|
+|-----    -|transfer into small box|
+|---      -|final wrapping of box containing chocolate bar|
+|------    |alert the user|
 
 ***
 BLACK BOX MODEL
