@@ -17,7 +17,7 @@ Processing
 
 despensing
 |  |carry the chocolate|
-|  |transfer|
+|  |transfer into small box|
 |  |final wrapping of box containing chocolate bar|
 |  |alert the user|
 
@@ -39,9 +39,13 @@ https://user-images.githubusercontent.com/54520539/65224138-377d5180-dae0-11e9-9
 *****
 2.3.3 MORPHOLOGICAL CHART
 
-|FUNCTION              | Mean 1            |Mean 2               | Mean 3  | Mean 4    |
-|----------------------|-------------------|---------------------|---------|-----------|
-| 1.input of choco bar | robotic arm       |conveyor belt        | by hand | by hand          |
-| 2.air suction        | air vaccum mortor |  air vaccum mortor  |  air vaccume mortor      |    -----       |
-| 3.  sealing          |  glue             |  current carrying copper wire to seal   | applying press at the ends  |------         |
-| 4. wrapping of small box containing the  choco bars    |  foil packets used  |  vertical foil stand     |  Two horizontal foil stands        |  ------|             
+|FUNCTION             | Mean 1            |Mean 2               | Mean 3  | Mean 4    |
+|---------------------|-------------------|---------------------|---------|------------|
+| 1.input of choco bar| robotic arm       |conveyor belt        | by hand |  rectangular box|
+|2.sensor            |light sensor      |ir sensor            |touch sensor | colour sensor|
+|3.air suction       |bellows            |  air vaccum pump    |  air vaccume motor|-------------|
+|4. sealing          |  glue             |  current carrying copper wire to seal   | applying press at the ends|heat seal |
+|5. cutting the wrap |    |cut by acrylic sheet with conducting wire during seal| vertical scissor| blade|
+|6.transfer | ramp |conveyor belt |gravitaional force |line contact bearings | |
+|7.indicators of start|yellow led|blue led|green led|orange led|   
+|8.indicator stop| vibration|buzzer|yellow led| bluetooth module|      
