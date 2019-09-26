@@ -25,7 +25,7 @@ despensing
 |  |alert the user|
 
 BLACK BOX MODEL
-![](https://user-images.githubusercontent.com/54520539/65221741-4281b300-dadb-11e9-98ec-75371e8874a2.jpg)
+
 
 
 ***
