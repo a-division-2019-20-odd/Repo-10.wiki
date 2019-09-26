@@ -50,5 +50,5 @@ BLACK BOX MODEL
 |4. sealing         |  glue             |  current carrying copper wire to seal   | applying press at the ends|heat seal |
 |5. cutting the wrap |    |cut by acrylic sheet with conducting wire during seal| vertical scissor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS085sfFoXJ8KGS89N-XZG8cxjXnQrRO6Nkth9_DvEUYxK7thA1) blade|
 |6.transfer |![]( https://images-na.ssl-images-amazon.com/images/I/51A3BlijGiL._SL1024_.jpg)ramp |![](https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-250x250.jpg)conveyor belt |gravitaional force |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3UYUFhMr-t_PhNwc6keOZpFCl-2yi_D3Sq5NJ7F1kEHgoKWxT)line contact bearings |by hand |
-|7.indicators of start|![](https://www.electronicscomp.com/image/cache/catalog/yellow-led-5mm-500x500.jpg)yellow led|blue led|green led|orange led|   
+|7.indicators of start|![](https://www.electronicscomp.com/image/cache/catalog/yellow-led-5mm-500x500.jpg)yellow led|![](https://i.ytimg.com/vi/Yo6JI_bzUzo/maxresdefault.jpg)white led|![](https://cdn.shopify.com/s/files/1/1490/5112/products/02760022_00.jpg?v=1478047975)green led|![](https://cdn-shop.adafruit.com/1200x900/297-00.jpg)red led|   
 |8.indicator stop| vibration|buzzer|yellow led| bluetooth module|      
