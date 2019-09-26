@@ -26,7 +26,7 @@ despensing
 
 BLACK BOX MODEL
 
-
+![](https://user-images.githubusercontent.com/54520539/65660639-f1c70880-e04c-11e9-88c9-20ebd5d07583.png)
 
 ***
 2.2.1 FUNCTION TREE
