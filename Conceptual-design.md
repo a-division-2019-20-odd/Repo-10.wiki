@@ -20,6 +20,7 @@ Processing
 |---- - - - - - --| indicate end to user|
 
 despensing
+
 |user input|machine output|
 |-----     |carry the chocolate|
 |-----    -|transfer into small box|
