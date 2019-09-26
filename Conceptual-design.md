@@ -24,6 +24,7 @@ despensing
 |  |final wrapping of box containing chocolate bar|
 |  |alert the user|
 
+***
 BLACK BOX MODEL
 
 ![](https://user-images.githubusercontent.com/54520539/65660639-f1c70880-e04c-11e9-88c9-20ebd5d07583.png)
@@ -35,7 +36,7 @@ BLACK BOX MODEL
 
 ***
 2.3.2 GLASS BOX
-![](
+![](https://user-images.githubusercontent.com/54520539/65660795-7023aa80-e04d-11e9-9cf2-2bc4aae8ccfe.png)
 
 
 *****
