@@ -61,6 +61,16 @@ BLACK BOX MODEL
 |7.indicators of start|![](https://www.electronicscomp.com/image/cache/catalog/yellow-led-5mm-500x500.jpg)yellow led|![](https://i.ytimg.com/vi/Yo6JI_bzUzo/maxresdefault.jpg)white led|![](https://cdn.shopify.com/s/files/1/1490/5112/products/02760022_00.jpg?v=1478047975)green led|![](https://cdn-shop.adafruit.com/1200x900/297-00.jpg)red led|   
 |8.indicator stop| vibration|![](https://images-na.ssl-images-amazon.com/images/I/411Aop-PPjL._SX342_.jpg)buzzer|![](https://www.electronicscomp.com/image/cache/catalog/yellow-led-5mm-500x500.jpg)yellow led|![](https://5.imimg.com/data5/WE/LC/MY-12329929/hc-05-bluetooth-module-breakout-500x500.jpg)bluetooth module|    
 
+
+
+
+
+
+
+
+
+
+
 additional material used  is  1.wrapping foil  
                           2.screw tighted clamp
                           3.vertical screw mechanism (tinkering lab)
