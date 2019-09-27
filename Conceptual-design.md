@@ -30,6 +30,7 @@ despensing
 |------    |transfer into small box|
 |------    |final wrapping of box containing chocolate bar|
 |------    |alert the user|
+|machine off|-------------|
 
 ***
 BLACK BOX MODEL
