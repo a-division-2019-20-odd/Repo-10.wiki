@@ -31,7 +31,7 @@ The best concept selected is
 
 **Justifications**:
 ****
-|  Design idea no      | Objective   |  Score given    |       justification          |
+|  Design idea No      | Objective   |  Score given    |       justification          |
 ---------------------------------------------------------------------------------------
 |            1         |             |                 |                              |
 |                      |             |                 |                              |
