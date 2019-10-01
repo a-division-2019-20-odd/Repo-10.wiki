@@ -54,19 +54,21 @@ Obtain the information through basic survey and customer interaction and arrive 
 ***
 Priority among various objectives is set through a technique called Pairwise Comparison Chart(PCC):
 ***
-| Objectives | Easy to Use | Portability | Automatic | wrapping | tightly wrap |  speed of production| score |
+| Objectives | Easy to Use | Portability | Automatic | wrapping | tightly wrap | safety | score |
 |------------|-------------|-------------|-----------|--------------|----------|-------------------|--------|
-| Easy to Use|   ***       | 0           | 0         | 1            | 1       |   1                |3| 
-|Portability | 1           |***          |1          | 1            | 1        | 1                 |5|
-|Automatic   | 1           |0            |***        | 1            | 1        |  1                |4|
-|wrapping chocolate| 1     |1            |1          |***           |   1      |1                 |5|
-|tightly wrap |1            |1           |1          |1              |***       | 1               |5|
-|speed of production|0      |0          |0           |0              |0         |***             |0|
+| Easy to Use|   ***       | 0           | 0         | 1            | 1        |     0              |2| 
+|Portability | 0           |***          |1          | 1            | 1        |     0             |3|
+|Automatic   | 1           |0            |***        | 1            | 1        |      0            |4|
+|wrapping chocolate| 1     |1            |1          |***           |   1      |       0         |4|
+|tightly wrap |1            |1           |1          |1              |***       |       0         |4|
+|safe to use |    1         |  1         |       1    |     1         |    1     |***             |  5     |
 
 ***
 ## Rank the objectives in order of decreasing value of importance and the list is as follows:
 ***
-1. Wrapping chocolate
+1. safe to use
+
+2. Wrapping chocolate
 
 2. Tightly wrap
 
@@ -74,9 +76,9 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 4. Semi automatic
 
-5. Easy to use
+5. portability
 
-6. Single speed production
+6. easy to use
 
 **problem definition 1,1 ; Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , semi automatic , with single speed of production . **
 
@@ -90,12 +92,12 @@ Priority among various objectives is set through a technique called Pairwise Com
  
 03. The shape of the wrapper should be rectangular only.
 
-05. Wrapper size has to be 5x2x5 cm.
+05. Wrapper size has to be 9x4x2 cm.
 
 06. The machine works for 4 hour on battery.
 
 
-  Problem Definition 1.2 :"Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with single speed of production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery." 
+  Problem Definition 1.2 :"Design a chocolate wrapping machine which tightly wraps the chocolate and is portable the design has to be easy to use , automatic , with safety in production. Budget must cost under 5000 Rs.The size of the machine must be 5x2x2 ft  with wrapper size of 5x2x5 cm. The machine should work 1 hour on battery." 
 ***
 
 
