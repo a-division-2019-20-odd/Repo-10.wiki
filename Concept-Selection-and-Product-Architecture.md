@@ -41,13 +41,13 @@ The best concept selected is : DESIGN IDEA 2
 |             2        |   safety       |                 |                              |
 |                      |   tightwrap    |                 |                              |
 |                      |   automatic    |                 |                              |
-|                      |    portability    |                 |                              |
-|                      |   easytouse      |                 |                              |
-|             3        |     safety       |                 |                              |
-|                      |  tightwrap        |                 |                              |
-|                      |  automatic        |                 |                              |
-|                      |      portability     |                 |                              |
-|                      |      easytouse    |                 |                              |
+|                      |    portability   |                 |                              |
+|                      |   easytouse      |             |                              |
+|             3        |     safety       |   datum              |                              |
+|                      |  tightwrap       |   datum              |                              |
+|                      |  automatic       |  datum         |                              |
+|                      |      portability     | datum                 |                              |
+|                      |      easytouse   |   datum               |                              |
 |             4        |   safety          |                 |                              |
 |                      |   tightwrap      |                 |                              |
 |                      |  automatic       |                 |                          |
