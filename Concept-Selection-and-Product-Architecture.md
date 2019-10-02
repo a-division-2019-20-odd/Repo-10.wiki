@@ -18,26 +18,26 @@ Below are the identified and prioritised Objectives
 ****
 | Objectives | Design idea 1| Design idea 2| Design idea 3 | Design idea 4 |
 |------------|--------------|--------------|---------------|---------------|
-| safety     |              |               |               |
-| tight wra  |              |              |               |               |
-|  automatic |              |              |               |               |
-| portability|              |              |               |               |
-| easy yo use|              |              |               |               |
-|+Score      |              |              |               |               |
-|-Score      |              |              |               |               |
-|Total       |              |              |               |               |
+| safety     |    -           |   +         |  DATUM             |    +         |
+| tight wrap  |   --         |    ++          |  DATUM             |     ++          |
+|  automatic |    -          |    +          |   DATUM             |    +           |
+| portability|    +          |    +         |    DATUM            |    +        |
+| easy yo use|    -          |    +         |    DATUM            |     -          |
+|+Score      |  +17          |   42           |     DATUM           |  42             |
+|-Score      |   -35           |   0           |   DATUM             |  -6             |
+|Total       |   -18           |  42            |    DATUM            |  36             |
 
-The best concept selected is
+The best concept selected is : DESIGN IDEA 2
 
 **Justifications**:
 ****
 |  Design idea No      | Objective   |  Score given    |       justification          |
 |----------------------|-------------|-----------------|------------------------------|
-|            1         |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
+|            1         |  safety      |   -10           |  there is a robotic arm involved in the process, can malfunction           and risk safety             |
+|                      |   tight wrap          |-18            | Bellows used in making wrap air tight , which is ; opening is glued(edible glue) and not heat sealed                              |
+|                      | automatic            |   -7              |the process of air sucktion and sealing is done by hand                             |
+|                      | portability           |  +7               | the size is compact compared to datum                             |
+|                      | easy to use           |-6                 | as the key sub process are not automated , the skill has to be learned by user                            |
 |             2        |             |                 |                              |
 |                      |             |                 |                              |
 |                      |             |                 |                              |
