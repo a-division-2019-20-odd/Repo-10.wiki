@@ -38,18 +38,18 @@ The best concept selected is : DESIGN IDEA 2
 |                      | automatic            |   -7              |the process of air sucktion and sealing is done by hand                             |
 |                      | portability           |  +7               | the size is compact compared to datum                             |
 |                      | easy to use           |-6                 | as the key sub process are not automated , the skill has to be learned by user                            |
-|             2        |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|             3        |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|             4        |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |
-|                      |             |                 |                              |   
+|             2        |   safety       |                 |                              |
+|                      |   tightwrap    |                 |                              |
+|                      |   automatic    |                 |                              |
+|                      |    portability    |                 |                              |
+|                      |   easytouse      |                 |                              |
+|             3        |     safety       |                 |                              |
+|                      |  tightwrap        |                 |                              |
+|                      |  automatic        |                 |                              |
+|                      |      portability     |                 |                              |
+|                      |      easytouse    |                 |                              |
+|             4        |   safety          |                 |                              |
+|                      |   tightwrap      |                 |                              |
+|                      |  automatic       |                 |                          |
+|                      |   portability      |                 |                              |
+|                      |   easytouse        |                 |                              |   
