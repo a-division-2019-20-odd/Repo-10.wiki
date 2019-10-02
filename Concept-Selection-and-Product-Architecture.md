@@ -6,6 +6,21 @@ Below are the identified and prioritised Objectives
     4. portable
     5. easy to use
     
+
+Designs
+
+design 1.
+
+
+design 2.
+
+
+design 3.
+
+
+design 4. 
+
+
  Assign Weightage for the stated objectives
 ****
 | s.no|objectives|weightage|
