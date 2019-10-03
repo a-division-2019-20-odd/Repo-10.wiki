@@ -87,6 +87,7 @@ COMPONENTS HIERARCHY
 |-------------------- | acryl cutter     |-----------------------|
 |-------- ------------| wrapping foil    |---------------------- |
 |-------              | dc motors        |-----------------------|
+
 ***
 
 #SYSTEM INTERACTION TABLE :-
