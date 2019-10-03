@@ -77,25 +77,31 @@ CLUSTERING OF SUBSYSTEMS
 
 ***
 
-COMPONENTS HEIRARCHY
+
 
 
 ***
-|   INPUT   | PROCESSING      |  DISPENSING           |
-|                                  |              |                          |
-|                              |                |               |
-|                       |                       |                      |
+ |   INPUT    |  PROCESSING       |  DISPENSING            |
+ |                                   |             |                         |
+ |                                |                |                |
+ |                       |                        |                      |
+
+
+***
+## SUBSYSTEMS IDENTIFIED
+
+IDENTIFIED LIST OF SUBSYSTEMS
+***
+|   Si no    |  subsystem      |
+|   1        |  INPUT          |
+|  2         |  PROCESSING           |
+|  3         |  DISPENSING           |
+***
+COMPONENTS HIERARCHY
+
 ***
 #SYSTEM INTERACTION TABLE
 
-## SUBSTEMS IDENTIFIED
-LIST OF SUBSYSTEMS
-***
-|  Si no    | subsystem     |
-|  1        | INPUT         |
-| 2         | PROCESSING           |
-| 3         | DISPENSING           |
-***
 TYPES OF INTERACTION
 1.material interaction
 2.energy interaction
