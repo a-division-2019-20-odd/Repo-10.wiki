@@ -44,6 +44,7 @@ design 4.
 |Total       |   -18           |  42            |    DATUM            |  36             |
 
 The best concept selected is : DESIGN IDEA 2
+![](https://user-images.githubusercontent.com/54520539/66091822-ede43a80-e5a6-11e9-80b0-fda5018bee2d.JPG)
 
 **Justifications**:
 ****
