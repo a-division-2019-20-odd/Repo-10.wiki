@@ -89,22 +89,23 @@ CLUSTERING OF SUBSYSTEMS
 
 ***
 ## SUBSYSTEMS IDENTIFIED
-|1 | input   |
-|2 | processing|
-|3 | dispencing |
+***
+ | 1  | input       |
+ | 2  | processing  |
+ | 3  | dispencing  |
 
 ***
 COMPONENTS HIERARCHY
 ***
 | input system |processing system |dispensing system |
-| a parallelopiped box |ir sensor | ramp |
-|white led light| conveyor belt| small box |
+| a parallelopiped box  | ir sensor | ramp |
+|white led light | conveyor belt| small box |
 |switches| heat seals| buzzer(indication end)|
-|--------| acryl cutter|--------|
-|--------| wrapping foil|-------|
-|-------|dc motors|--------|
+|-------- | acryl cutter |--------|
+|-------- | wrapping foil |------- |
+|------- | dc motors |--------|
 ***
-#SYSTEM INTERACTION TABLE
+#SYSTEM INTERACTION TABLE :-
 ***
 TYPES OF INTERACTION
 1.material interaction
@@ -114,10 +115,10 @@ TYPES OF INTERACTION
 ***
 SUB SYSTEM 1 : input
 ***
-|interaction | processing| dispensing|
-|material | yes|yes|
-|data |yes |no |
-|energy|yes| no |
+| interaction  | processing | dispensing |
+| material | yes | yes |
+| data  | yes  | no    | 
+| energy  |yes | no  |
 
 justification:
 Material interaction takes place as bar chocolate is transferred THROUGH 1st ,2nd and 3rd subsystem respectively.
@@ -127,10 +128,10 @@ The electrical energy is sent to both 2nd subsystem for work to be done. 3 subsy
 ***
 SUB SYSTEM 2 : processing
 ***
-|interaction|input|dispensing|
-|material| yes | yes|
-|data| no | no|
-|energy| no |yes|
+|interaction  | input   |   dispensing      |
+|material  | yes | yes  |
+|data | no  | no|
+|energy | no | yes |
 
 justification:
 Material interaction takes place when bar chocolate from subsystem 2 is interacted with 1st and 3rd subsystem.
@@ -140,10 +141,10 @@ rotatory motion is transferred linear motion in conveyor belts by the dc motors.
 ***
 SUB SYSTEM 3: dispensing
 ***
-| interaction|processing|input|
-| material | yes | yes|
-| data| no  | yes|
-| energy | yes |yes|
+| interaction|processing|input |
+| material | yes  | yes   |
+| data| no   | yes  |
+| energy | yes |yes |
 
 justification:
 Material interactions takes place as chocolate is transferred through all the sub systems.
