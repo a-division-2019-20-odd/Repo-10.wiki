@@ -75,7 +75,10 @@ The best concept selected is : DESIGN IDEA 2
 
 LIST OF SUBSYSTEMS
 
-
+|Si no| subsystem|
+|1| INPUT        |
+|2| PROCESSING|
+|3|DISPENSING|
 
 
 ***
