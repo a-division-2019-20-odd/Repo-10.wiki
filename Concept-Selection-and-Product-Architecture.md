@@ -115,7 +115,7 @@ SUB SYSTEM 2 : processing
 |interaction  | input   |   dispensing     |
 |material     |yes      | yes              |
 |data         |     no  | no               |
-|energy | no | yes |
+|energy       |      no |              yes |
 
 ***
 
@@ -126,6 +126,7 @@ rotatory motion is transferred linear motion in conveyor belts by the dc motors.
 
 ***
 SUB SYSTEM 3: dispensing
+
 ***
 
 |-----------|-----------|------|
