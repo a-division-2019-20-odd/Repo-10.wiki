@@ -68,6 +68,7 @@ CLUSTERING OF SUBSYSTEMS
 
 ## SUBSYSTEMS IDENTIFIED
 ***
+
  |----|-------------|
  | 1  | input       |
  | 2  | processing  |
@@ -75,7 +76,9 @@ CLUSTERING OF SUBSYSTEMS
 
 ***
 COMPONENTS HIERARCHY
+
 ***
+
 |---------------------|------------------|-----------------------|
 |input system         |processing system |dispensing system      |
 |a parallelopiped box | ir sensor        | ramp                  |
@@ -87,6 +90,7 @@ COMPONENTS HIERARCHY
 ***
 
 #SYSTEM INTERACTION TABLE :-
+
 ***
 
 TYPES OF INTERACTION
@@ -95,7 +99,9 @@ TYPES OF INTERACTION
 3.data interaction
 
 ***
+
 SUB SYSTEM 1 : input
+
 ***
 |--------------|------------|------------|
 | interaction  | processing | dispensing |
@@ -109,7 +115,9 @@ The LED signal, Buzzer sound is the data interaction sent to 3rd subsystem to al
 The electrical energy is sent to both 2nd subsystem for work to be done. 3 subsystem makes use of ramp
 
 ***
+
 SUB SYSTEM 2 : processing
+
 ***
 |-------------|---------|------------------|
 |interaction  | input   |   dispensing     |
@@ -125,6 +133,7 @@ No data interaction with other subsystems.
 rotatory motion is transferred linear motion in conveyor belts by the dc motors.
 
 ***
+
 SUB SYSTEM 3: dispensing
 
 ***
