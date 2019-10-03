@@ -67,6 +67,7 @@ CLUSTERING OF SUBSYSTEMS
 ***
 
 ## SUBSYSTEMS IDENTIFIED
+
 ***
 
  |----|-------------|
@@ -75,6 +76,7 @@ CLUSTERING OF SUBSYSTEMS
  | 3  | dispencing  |
 
 ***
+
 COMPONENTS HIERARCHY
 
 ***
