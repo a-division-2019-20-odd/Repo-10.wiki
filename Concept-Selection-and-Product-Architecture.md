@@ -72,7 +72,10 @@ The best concept selected is : DESIGN IDEA 2
 |                      |   easytouse        |  -6                |   there exist to many components which have to be throughly understood by the user                       |   
 
 ***
+CLUSTERING OF SUBSYSTEMS
 
+
+***
 LIST OF SUBSYSTEMS
 
 |Si no| subsystem|
@@ -80,9 +83,16 @@ LIST OF SUBSYSTEMS
 |2| PROCESSING|
 |3|DISPENSING|
 
+***
+COMPONENTS HEIRARCHY
 
+|INPUT|PROCESSING|DISPENSING|
+||||
+||||
+||||
 ***
 SYSTEM INTERACTION TABLE
+
 
 ***
 
