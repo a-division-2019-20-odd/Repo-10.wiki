@@ -75,19 +75,10 @@ The best concept selected is : DESIGN IDEA 2
 CLUSTERING OF SUBSYSTEMS
 ![](https://user-images.githubusercontent.com/54520539/66097449-0f035600-e5bc-11e9-9239-f9e92561b8f7.png)
 
-***
-
-
 
 
 ***
- |   INPUT    |  PROCESSING       |  DISPENSING            |
- |            |             |                         |
- |                                |                |                |
- |                       |                        |                      |
 
-
-***
 ## SUBSYSTEMS IDENTIFIED
 ***
  | 1  | input       |
