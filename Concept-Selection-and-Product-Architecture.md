@@ -69,7 +69,7 @@ CLUSTERING OF SUBSYSTEMS
 ## SUBSYSTEMS IDENTIFIED
 
 ***
-
+ |    |             |
  |----|-------------|
  | 1  | input       |
  | 2  | processing  |
