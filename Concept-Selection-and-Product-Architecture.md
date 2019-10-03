@@ -10,13 +10,14 @@ Below are the identified and prioritised Objectives
 
  Assign Weightage for the stated objectives
 ****
-| s.no|objectives|weightage|
-|-----|----------|---------|
-| 1.  |   safety        |    10       |
-| 2.  | Tightly wrapping chocolate         |  9       |
-| 3.  |   automatic     |  7   |
-| 4.  |   potability     |  7           |
-| 5.  |  easy to use      |    6        |
+
+| s.no|objectives                   |weightage|
+|-----|-----------------------------|---------|
+| 1.  |   safety                    |    10   |
+| 2.  | Tightly wrapping chocolate  |  9      |
+| 3.  |   automatic                 |  7      |
+| 4.  |   potability                |  7      |
+| 5.  |  easy to use                |    6    |
 ****
 | Objectives | Design idea 1| Design idea 2| Design idea 3 | Design idea 4 |
 |------------|--------------|--------------|---------------|---------------|
