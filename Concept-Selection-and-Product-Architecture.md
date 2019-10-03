@@ -80,7 +80,7 @@ CLUSTERING OF SUBSYSTEMS
 COMPONENTS HIERARCHY
 
 ***
-
+|                     |                  |                       |
 |---------------------|------------------|-----------------------|
 |input system         |processing system |dispensing system      |
 |a parallelopiped box | ir sensor        | ramp                  |
@@ -106,6 +106,7 @@ TYPES OF INTERACTION
 SUB SYSTEM 1 : input
 
 ***
+|              |            |            |
 |--------------|------------|------------|
 | interaction  | processing | dispensing |
 | material     |        yes |        yes |
@@ -122,6 +123,8 @@ The electrical energy is sent to both 2nd subsystem for work to be done. 3 subsy
 SUB SYSTEM 2 : processing
 
 ***
+
+|             |         |                  |
 |-------------|---------|------------------|
 |interaction  | input   |   dispensing     |
 |material     |yes      | yes              |
@@ -140,7 +143,7 @@ rotatory motion is transferred linear motion in conveyor belts by the dc motors.
 SUB SYSTEM 3: dispensing
 
 ***
-
+|           |           |      | 
 |-----------|-----------|------|
 |interaction|processing |input |
 | material  | yes       | yes  |
