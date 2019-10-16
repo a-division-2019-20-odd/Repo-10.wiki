@@ -74,3 +74,10 @@ BLACK BOX MODEL
 additional material used  is  1.wrapping foil  
                           2.screw tighted clamp
                           3.vertical screw mechanism (tinkering lab)
+
+
+DESIGNS
+![](https://user-images.githubusercontent.com/54520539/66894712-bcd82100-f00e-11e9-91f5-148aa72eec48.JPG)
+![](https://user-images.githubusercontent.com/54520539/66894739-d37e7800-f00e-11e9-8d32-bc663ae5b2ba.JPG)
+![](https://user-images.githubusercontent.com/54520539/66894776-e5f8b180-f00e-11e9-9ebd-e8ddf70c26ec.JPG)
+![](https://user-images.githubusercontent.com/54520539/66894821-fc9f0880-f00e-11e9-842c-473782a5ad87.JPG)
