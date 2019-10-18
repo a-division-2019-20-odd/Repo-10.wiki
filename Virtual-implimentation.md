@@ -61,8 +61,5 @@
 
 
 
-## CIRCUIT DIAGRAM
-
-
 
 
