@@ -32,6 +32,8 @@
 
 
 
+#CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/54679191/67077292-8f28de80-f1ac-11e9-98c7-d53ea8874433.png)
 
 
 
