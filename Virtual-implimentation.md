@@ -17,7 +17,7 @@
 
 
 
-# PROCESSING
+##   PROCESSING
 ## BILLING OF MATERIALS
 |  Si no     |   name of part  | description about part |quantity required |fabrication needed  |cost|
 |------------|-----------------|------------------------|------------------|--------------------|-----|
@@ -29,17 +29,17 @@
 | 6  |    led             |                                 |               |                      |     |
 
 
-# flowchart of processing
+## flowchart of processing
   
 
 
 
-#CIRCUIT DIAGRAM
+##  CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/54679191/67077292-8f28de80-f1ac-11e9-98c7-d53ea8874433.png)
 
 
 
-#DISPENSING
+## DISPENSING
 ## BILLING OF MATERIALS 
 
 |  Si no     |   name of part  | description about part |quantity required |fabrication needed  |cost|
@@ -61,7 +61,7 @@
 
 
 
-# CIRCUIT DIAGRAM
+## CIRCUIT DIAGRAM
 
 
 
