@@ -15,9 +15,10 @@
 
 
 
+## 3D REP
+![](https://user-images.githubusercontent.com/54679191/67083174-50992100-f1b8-11e9-9c84-3a15925baf9d.png)
 
-
-##   PROCESSING
+#   PROCESSING
 ## BILLING OF MATERIALS
 |  Si no     |   name of part  | description about part |quantity required |fabrication needed  |cost|
 |------------|-----------------|------------------------|------------------|--------------------|-----|
@@ -37,8 +38,10 @@
 ##  CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/54679191/67077292-8f28de80-f1ac-11e9-98c7-d53ea8874433.png)
 
-
-
+# 3D REP
+![](https://user-images.githubusercontent.com/54679191/67082794-7e319a80-f1b7-11e9-835d-5bd7176a1444.png)
+![](https://user-images.githubusercontent.com/54679191/67082875-ab7e4880-f1b7-11e9-92b6-d27c10bbad48.png)
+![](https://user-images.githubusercontent.com/54679191/67083174-50992100-f1b8-11e9-9c84-3a15925baf9d.png)
 ## DISPENSING
 ## BILLING OF MATERIALS 
 
@@ -50,6 +53,7 @@
 
 
 ## flowchart of dispencing
+![](https://user-images.githubusercontent.com/54679191/67083877-930f2d80-f1b9-11e9-8e58-d749408df58f.png)
 
 
 
@@ -61,5 +65,5 @@
 
 
 
-
-
+## 3D REP
+![](https://user-images.githubusercontent.com/54679191/67083367-a7065f80-f1b8-11e9-8e19-787effdfd439.png)
