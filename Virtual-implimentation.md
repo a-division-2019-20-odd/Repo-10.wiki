@@ -42,7 +42,7 @@
 ![](https://user-images.githubusercontent.com/54679191/67082794-7e319a80-f1b7-11e9-835d-5bd7176a1444.png)
 ![](https://user-images.githubusercontent.com/54679191/67082875-ab7e4880-f1b7-11e9-92b6-d27c10bbad48.png)
 ![](https://user-images.githubusercontent.com/54679191/67083174-50992100-f1b8-11e9-9c84-3a15925baf9d.png)
-![](https://user-images.githubusercontent.com/54679191/67083174-50992100-f1b8-11e9-9c84-3a15925baf9d.png)
+
 ## DISPENSING
 ## BILLING OF MATERIALS 
 
