@@ -4,9 +4,9 @@
 
 |  Si no     |   name of part  | description about part |quantity required |fabrication needed  |cost|
 |------------|-----------------|------------------------|-------------------|-------------------|-----|
-|  1        |  RECTANGULAR ACRYLIC BOX | FOR INPUT OF CHOCO BAR|         1    |  ---      |        |
-|  2       |  WRAPPER PAPER        |   FOR STORING INPUT        | 4               | ---      |            |
-|  3     |    led            |                         |               |                      |    |
+|  1        |  RECTANGULAR ACRYLIC BOX | FOR INPUT OF CHOCO BAR|         1(12x12cms)    |  ---      |    130 rs     |
+|  2       |  WRAPPER PAPER        |   FOR STORING INPUT        | 4               | ---      |  20 rs          |
+|  3     |    led            |                         |      4         |                      |   10 rs |
 
 ## flowchart of input
 
@@ -21,12 +21,12 @@
 ## BILLING OF MATERIALS
 |  Si no     |   name of part  | description about part |quantity required |fabrication needed  |cost|
 |------------|-----------------|------------------------|------------------|--------------------|-----|
-|  1 |  uln driver 2003   |  to drive the motor  |         1    |       ---      |        |
-|  2 |   ir sensor      |  to read the choco bar |        1      |      ---      |      |
-|  3 |     conveyor belt       | to carry the bar   |  1 loop    | ---     |            |
-| 4 |   bread board            |  for shorting ground and vcc   |         1    |  ---      |       | 
-|  5 | arduino AT MEGA          | source for microcontroling       |       1   | ---      |        |
-| 6  |    led             |                                 |               |                      |     |
+|  1 |  uln driver 2003   |  to drive the motor  |         1    |       ---      |  165 rs      |
+|  2 |   ir sensor      |  to read the choco bar |        1      |      ---      |   50 rs   |
+|  3 |     conveyor belt       | to carry the bar   |  1 loop, 40inches, 4 pulley   | ---     |    300 rs        |
+| 4 |   bread board            |  for shorting ground and vcc   |         1    |  ---      |  65 rs     | 
+|  5 | arduino AT MEGA          | source for microcontroling       |       1   | ---      |  1000 rs      |
+| 6  |    led             |                                 |        1       |                      |  2.5 rs   |
 
 
 ## flowchart of processing
@@ -44,9 +44,9 @@
 
 |  Si no     |   name of part  | description about part |quantity required |fabrication needed  |cost|
 |------------|-----------------|------------------------|------------------|--------------------|----|
-|  1        |  cardboard box | for storing all wrapped chocos|         1    |  ---      |        |
-|  2       |  WRAPPER PAPER        |   FOR STORING INPUT        | 4    | ---      |          |
-|  3    |   buzzer             |  for indicating end |     1          |      ---     |           |
+|  1        |  cardboard box | for storing all wrapped chocos|         1    |  ---      |     20 rs   |
+|  2       |  WRAPPER PAPER        |   FOR STORING INPUT        | 4    | ---      |        20 rs  |
+|  3    |   buzzer             |  for indicating end |     1          |      ---     |        70 rs   |
 
 
 ## flowchart of dispencing
