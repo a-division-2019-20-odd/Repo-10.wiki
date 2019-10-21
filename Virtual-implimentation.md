@@ -58,14 +58,11 @@
 ![](https://user-images.githubusercontent.com/54679191/67083877-930f2d80-f1b9-11e9-8e58-d749408df58f.png)
 
 
-
-
-
-
-
-
-
-
-
 ## 3D REP
 ![](https://user-images.githubusercontent.com/54679191/67083367-a7065f80-f1b8-11e9-8e19-787effdfd439.png)
+
+
+
+3D Assembly
+![](https://user-images.githubusercontent.com/54521130/67179213-49118c00-f3f3-11e9-9a5a-e94e7b08fd74.png)
+![](https://user-images.githubusercontent.com/54521130/67179364-b1606d80-f3f3-11e9-83fc-6d31aa123f0b.png)
