@@ -9,7 +9,7 @@
 |  3     |    led            |                         |      4         |                      |   10 rs |
 
 ## flowchart of input
-
+![](https://user-images.githubusercontent.com/54520539/67463087-6b5b1200-f65e-11e9-8922-fe538f3e1442.png)
 ![](https://user-images.githubusercontent.com/54521130/67087474-a2de4000-f1c0-11e9-8d9b-34a6156d318e.png)
 
 
