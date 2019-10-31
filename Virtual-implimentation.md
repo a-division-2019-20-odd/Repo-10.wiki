@@ -25,7 +25,12 @@
 
 
 ## flowchart of processing
-![]( https://user-images.githubusercontent.com/54679191/67083949-b1752900-f1b9-11e9-85e5-e6021ffb4e13.png)
+![]( https://user-images.githubusercontent.com/54679191/67083949-7e319a80-f1b7-11e9-835d-5bd7176a1444.png)
+![](https://user-
+images.githubusercontent.com/54679191/67082794-ab7e4880-f1b7-11e9-92b6-d27c10bbad48.png)
+![https://user--
+images.githubusercontent.com/54679191/670813174-50992100-fb8-11e9-
+9c84-3a15925baf9d.png)
 
 
 
