@@ -37,7 +37,8 @@
 
 ## 3d rep
 ![](https://user-images.githubusercontent.com/54520539/68088574-94fa1180-fe86-11e9-9181-9df330deaa59.png)
-
+![](https://user-images.githubusercontent.com/54520539/68088664-48630600-fe87-11e9-8367-8d974387609e.png)
+![](https://user-images.githubusercontent.com/54520539/68088695-8829ed80-fe87-11e9-97f7-8c51542ebd44.png)
 
 ## DISPENSING
 ## BILLING OF MATERIALS 
