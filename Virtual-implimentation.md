@@ -11,7 +11,8 @@
 ## flowchart of input
 ![]()
 
-
+## 3d rep
+![](https://user-images.githubusercontent.com/54520539/68088615-ebffe680-fe86-11e9-8375-b64306660d1a.png)
 #   PROCESSING
 ## BILLING OF MATERIALS
 |  Si no     |   name of part  | description about part |quantity required |fabrication needed  |cost|
@@ -34,6 +35,8 @@
 ##  CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/54679191/67077292-8f28de80-f1ac-11e9-98c7-d53ea8874433.png)
 
+## 3d rep
+![](https://user-images.githubusercontent.com/54520539/68088574-94fa1180-fe86-11e9-9181-9df330deaa59.png)
 
 
 ## DISPENSING
