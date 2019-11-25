@@ -64,10 +64,11 @@
 
 ## Battery sizing
 Number of hours,
-               n=number of motors*Battery size/maximum load current
+               n=number of motors* Battery size /maximum load current
                 =1*x/o.3
                x=0.3 Ah
                x=300 mAh
+
 ## Motor Sizing
 m=0.25kg ,u=o.45~o.5      
 F=u*w
