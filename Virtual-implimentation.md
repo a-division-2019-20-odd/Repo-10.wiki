@@ -63,7 +63,8 @@
 ![](https://user-images.githubusercontent.com/54521130/67179364-b1606d80-f3f3-11e9-83fc-6d31aa123f0b.png)
 
 ## Battery sizing
-Number of hoursn=number of motors*Battery size/maximum load current
+Number of hours,
+               n=number of motors*Battery size/maximum load current
                 =1*x/o.3
                x=0.3 Ah
                x=300 mAh
