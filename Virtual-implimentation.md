@@ -61,3 +61,27 @@
 3D Assembly
 ![](https://user-images.githubusercontent.com/54521130/67179213-49118c00-f3f3-11e9-9a5a-e94e7b08fd74.png)
 ![](https://user-images.githubusercontent.com/54521130/67179364-b1606d80-f3f3-11e9-83fc-6d31aa123f0b.png)
+
+## Battery sizing
+Number of hoursn=number of motors*Battery size/maximum load current
+                =1*x/o.3
+               x=0.3 Ah
+               x=300 mAh
+## Motor Sizing
+m=0.25kg ,u=o.45~o.5      
+F=u*w
+ =0.5*2.5
+ =1.25N
+
+W=mg
+ =0.25*10
+ =2.5Kg
+
+Tc =FD/2n
+   =1.25*0.2/2*0.9
+   =0.125
+
+Ttotal=0.125*1.5
+      =2
+
+Dc Motor=60 rpm
