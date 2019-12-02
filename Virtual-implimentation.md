@@ -90,3 +90,5 @@ Dc Motor=60 rpm
 
 image 
 ![](https://user-images.githubusercontent.com/54521130/69929351-b7626780-14e4-11ea-9894-5ff3e2f165db.JPG)
+
+![](https://user-images.githubusercontent.com/54521130/69929506-3e174480-14e5-11ea-9c92-7941829f9a44.JPG)
