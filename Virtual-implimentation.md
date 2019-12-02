@@ -87,3 +87,6 @@ Ttotal=0.125*1.5
       =2
 
 Dc Motor=60 rpm
+
+image 
+![](https://user-images.githubusercontent.com/54521130/69929351-b7626780-14e4-11ea-9894-5ff3e2f165db.JPG)
