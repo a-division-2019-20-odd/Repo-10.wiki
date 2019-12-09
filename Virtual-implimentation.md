@@ -72,7 +72,7 @@ Number of hours,
 ## Motor Sizing
 m=0.25kg ,u=o.45~o.5      
 F=u*w
- =0.5*2.5
+ =0.5* 2.5
  =1.25N
 
 W=mg
